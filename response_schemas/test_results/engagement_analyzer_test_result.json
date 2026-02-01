@@ -1,0 +1,85 @@
+{
+  "agent_name": "Engagement Analyzer",
+  "agent_id": "697f0326066158e77fde68c5",
+  "test_message": "Analyze engagement trends for AI-related posts",
+  "expected_purpose": "assistant",
+  "timestamp": "2026-02-01T07:41:27.135242",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "trending_topics": [
+        {
+          "topic": "AI in Healthcare",
+          "engagement_score": 87,
+          "growth_rate": 15,
+          "related_hashtags": [
+            "#AI",
+            "#HealthTech",
+            "#AIHealthcare"
+          ],
+          "sentiment": "positive"
+        },
+        {
+          "topic": "AI and Job Automation",
+          "engagement_score": 78,
+          "growth_rate": 12,
+          "related_hashtags": [
+            "#AI",
+            "#JobAutomation",
+            "#FutureOfWork"
+          ],
+          "sentiment": "negative"
+        },
+        {
+          "topic": "AI Ethics",
+          "engagement_score": 82,
+          "growth_rate": 18,
+          "related_hashtags": [
+            "#AIEthics",
+            "#EthicalAI",
+            "#AI"
+          ],
+          "sentiment": "neutral"
+        }
+      ],
+      "engagement_insights": {
+        "top_performing_posts": [
+          "The role of AI in future healthcare systems.",
+          "The impact of AI on job markets.",
+          "Addressing ethical concerns in AI development."
+        ],
+        "engagement_rate": 8.7,
+        "peak_activity_times": [
+          "14:00-16:00 UTC",
+          "20:00-22:00 UTC"
+        ],
+        "audience_sentiment": "neutral"
+      },
+      "recommendations": [
+        {
+          "suggestion": "Increase content related to AI impact on daily life as it shows positive engagement trends.",
+          "priority": "high",
+          "expected_impact": "Increase in audience reach and engagement"
+        },
+        {
+          "suggestion": "Diversify AI-related topics with a focus on ethical discussions to capture neutral sentiment audience.",
+          "priority": "medium",
+          "expected_impact": "Enhance audience discussions and engagement"
+        },
+        {
+          "suggestion": "Optimize posting times around identified peak activity periods.",
+          "priority": "high",
+          "expected_impact": "Maximize visibility and interaction"
+        }
+      ],
+      "analysis_timestamp": "2023-10-04T12:00:00Z"
+    },
+    "metadata": {
+      "agent_name": "Engagement Analyzer",
+      "timestamp": "2023-10-04T12:00:00Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"trending_topics\": [\n      {\n        \"topic\": \"AI in Healthcare\",\n        \"engagement_score\": 87,\n        \"growth_rate\": 15,\n        \"related_hashtags\": [\"#AI\", \"#HealthTech\", \"#AIHealthcare\"],\n        \"sentiment\": \"positive\"\n      },\n      {\n        \"topic\": \"AI and Job Automation\",\n        \"engagement_score\": 78,\n        \"growth_rate\": 12,\n        \"related_hashtags\": [\"#AI\", \"#JobAutomation\", \"#FutureOfWork\"],\n        \"sentiment\": \"negative\"\n      },\n      {\n        \"topic\": \"AI Ethics\",\n        \"engagement_score\": 82,\n        \"growth_rate\": 18,\n        \"related_hashtags\": [\"#AIEthics\", \"#EthicalAI\", \"#AI\"],\n        \"sentiment\": \"neutral\"\n      }\n    ],\n    \"engagement_insights\": {\n      \"top_performing_posts\": [\n        \"The role of AI in future healthcare systems.\",\n        \"The impact of AI on job markets.\",\n        \"Addressing ethical concerns in AI development.\"\n      ],\n      \"engagement_rate\": 8.7,\n      \"peak_activity_times\": [\"14:00-16:00 UTC\", \"20:00-22:00 UTC\"],\n      \"audience_sentiment\": \"neutral\"\n    },\n    \"recommendations\": [\n      {\n        \"suggestion\": \"Increase content related to AI impact on daily life as it shows positive engagement trends.\",\n        \"priority\": \"high\",\n        \"expected_impact\": \"Increase in audience reach and engagement\"\n      },\n      {\n        \"suggestion\": \"Diversify AI-related topics with a focus on ethical discussions to capture neutral sentiment audience.\",\n        \"priority\": \"medium\",\n        \"expected_impact\": \"Enhance audience discussions and engagement\"\n      },\n      {\n        \"suggestion\": \"Optimize posting times around identified peak activity periods.\",\n        \"priority\": \"high\",\n        \"expected_impact\": \"Maximize visibility and interaction\"\n      }\n    ],\n    \"analysis_timestamp\": \"2023-10-04T12:00:00Z\"\n  },\n  \"metadata\": {\n    \"agent_name\": \"Engagement Analyzer\",\n    \"timestamp\": \"2023-10-04T12:00:00Z\"\n  }\n}"
+}

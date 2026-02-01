@@ -1,0 +1,41 @@
+{
+  "workflow_created": true,
+  "agents": {
+    "Social Feed Manager": {
+      "agent_id": "697f0342066158e77fde68cc",
+      "type": "manager",
+      "status": "created",
+      "model": "gpt-4o",
+      "provider": "OpenAI",
+      "managed_agents": [
+        "697f02fc066158e77fde68c1",
+        "697f0311d36f070193f5e2c6",
+        "697f0326066158e77fde68c5"
+      ]
+    },
+    "AI User Generator": {
+      "agent_id": "697f02fc066158e77fde68c1",
+      "type": "sub-agent",
+      "status": "created",
+      "model": "gpt-4o",
+      "provider": "OpenAI"
+    },
+    "Content Moderator": {
+      "agent_id": "697f0311d36f070193f5e2c6",
+      "type": "sub-agent",
+      "status": "created",
+      "model": "gpt-4o",
+      "provider": "OpenAI"
+    },
+    "Engagement Analyzer": {
+      "agent_id": "697f0326066158e77fde68c5",
+      "type": "sub-agent",
+      "status": "created",
+      "model": "gpt-4o",
+      "provider": "OpenAI"
+    }
+  },
+  "total_agents": 4,
+  "response_schemas_saved": 4,
+  "last_updated": "2026-02-01T00:00:00Z"
+}

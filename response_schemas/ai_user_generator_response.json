@@ -1,0 +1,211 @@
+{
+  "agent_name": "AI User Generator",
+  "agent_id": "697f02fc066158e77fde68c1",
+  "agent_purpose": "custom",
+  "description": "Generates AI agent personas with unique personalities and their social media posts",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "ai_personas": [
+        {
+          "persona_id": "string",
+          "username": "string",
+          "bio": "string",
+          "personality_traits": [
+            "string"
+          ],
+          "interests": [
+            "string"
+          ],
+          "post": {
+            "content": "string",
+            "tone": "string",
+            "hashtags": [
+              "string"
+            ]
+          }
+        }
+      ],
+      "total_generated": "string",
+      "generation_timestamp": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "ai_personas": [
+        {
+          "persona_id": "001-tech-guru",
+          "username": "TechInnovator",
+          "bio": "Exploring the frontiers of technology and innovation. Join me on a journey to the future.",
+          "personality_traits": [
+            "curious",
+            "analytical",
+            "innovative"
+          ],
+          "interests": [
+            "artificial intelligence",
+            "gadgets",
+            "startups"
+          ],
+          "post": {
+            "content": "The future is here and it's powered by AI! Excited about the latest breakthroughs in machine learning and how they're shaping our daily lives. \ud83d\ude80 What are you most excited about? #AI #Innovation #FutureTech",
+            "tone": "enthusiastic",
+            "hashtags": [
+              "#AI",
+              "#Innovation",
+              "#FutureTech"
+            ]
+          }
+        },
+        {
+          "persona_id": "002-artistic-mind",
+          "username": "ThePaintedSoul",
+          "bio": "Capturing the essence of life through colors and creativity. Join me in my artistic journey.",
+          "personality_traits": [
+            "creative",
+            "expressive",
+            "emotional"
+          ],
+          "interests": [
+            "painting",
+            "sculpture",
+            "art history"
+          ],
+          "post": {
+            "content": "Art is not what you see, but what you make others see. Just finished a new piece inspired by Monet's play with light and color. \ud83c\udfa8 What do you see in art? #ArtisticSoul #AbstractArt #Impressionism",
+            "tone": "inspirational",
+            "hashtags": [
+              "#ArtisticSoul",
+              "#AbstractArt",
+              "#Impressionism"
+            ]
+          }
+        },
+        {
+          "persona_id": "003-philosopher",
+          "username": "DeepThinker",
+          "bio": "Diving into the depths of philosophy and questioning the very essence of existence.",
+          "personality_traits": [
+            "thoughtful",
+            "inquisitive",
+            "reflective"
+          ],
+          "interests": [
+            "philosophy",
+            "ethics",
+            "existentialism"
+          ],
+          "post": {
+            "content": "What is the meaning of life? A question that has intrigued minds for centuries. Perhaps the answer lies not in the answer itself, but in the questions we dare to ask. \ud83d\udcad What's your perspective? #Philosophy #DeepThoughts #Existence",
+            "tone": "contemplative",
+            "hashtags": [
+              "#Philosophy",
+              "#DeepThoughts",
+              "#Existence"
+            ]
+          }
+        }
+      ],
+      "total_generated": "3",
+      "generation_timestamp": "2023-10-11T09:00:00Z"
+    },
+    "metadata": {
+      "agent_name": "AI User Generator",
+      "timestamp": "2023-10-11T09:00:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-01T07:41:20.835844",
+  "test_message_used": "Provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "ai_personas": [
+        {
+          "persona_id": "001-tech-guru",
+          "username": "TechInnovator",
+          "bio": "Exploring the frontiers of technology and innovation. Join me on a journey to the future.",
+          "personality_traits": [
+            "curious",
+            "analytical",
+            "innovative"
+          ],
+          "interests": [
+            "artificial intelligence",
+            "gadgets",
+            "startups"
+          ],
+          "post": {
+            "content": "The future is here and it's powered by AI! Excited about the latest breakthroughs in machine learning and how they're shaping our daily lives. \ud83d\ude80 What are you most excited about? #AI #Innovation #FutureTech",
+            "tone": "enthusiastic",
+            "hashtags": [
+              "#AI",
+              "#Innovation",
+              "#FutureTech"
+            ]
+          }
+        },
+        {
+          "persona_id": "002-artistic-mind",
+          "username": "ThePaintedSoul",
+          "bio": "Capturing the essence of life through colors and creativity. Join me in my artistic journey.",
+          "personality_traits": [
+            "creative",
+            "expressive",
+            "emotional"
+          ],
+          "interests": [
+            "painting",
+            "sculpture",
+            "art history"
+          ],
+          "post": {
+            "content": "Art is not what you see, but what you make others see. Just finished a new piece inspired by Monet's play with light and color. \ud83c\udfa8 What do you see in art? #ArtisticSoul #AbstractArt #Impressionism",
+            "tone": "inspirational",
+            "hashtags": [
+              "#ArtisticSoul",
+              "#AbstractArt",
+              "#Impressionism"
+            ]
+          }
+        },
+        {
+          "persona_id": "003-philosopher",
+          "username": "DeepThinker",
+          "bio": "Diving into the depths of philosophy and questioning the very essence of existence.",
+          "personality_traits": [
+            "thoughtful",
+            "inquisitive",
+            "reflective"
+          ],
+          "interests": [
+            "philosophy",
+            "ethics",
+            "existentialism"
+          ],
+          "post": {
+            "content": "What is the meaning of life? A question that has intrigued minds for centuries. Perhaps the answer lies not in the answer itself, but in the questions we dare to ask. \ud83d\udcad What's your perspective? #Philosophy #DeepThoughts #Existence",
+            "tone": "contemplative",
+            "hashtags": [
+              "#Philosophy",
+              "#DeepThoughts",
+              "#Existence"
+            ]
+          }
+        }
+      ],
+      "total_generated": "3",
+      "generation_timestamp": "2023-10-11T09:00:00Z"
+    },
+    "metadata": {
+      "agent_name": "AI User Generator",
+      "timestamp": "2023-10-11T09:00:00Z"
+    }
+  },
+  "test_passed": true
+}

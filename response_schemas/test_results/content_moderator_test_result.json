@@ -1,0 +1,38 @@
+{
+  "agent_name": "Content Moderator",
+  "agent_id": "697f0311d36f070193f5e2c6",
+  "test_message": "Review this post for appropriateness: 'AI is transforming the future of social media!'",
+  "expected_purpose": "assistant",
+  "timestamp": "2026-02-01T07:41:22.525753",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "moderation_results": [
+        {
+          "post_id": "randomly-generated-id",
+          "decision": "approved",
+          "confidence": 0.95,
+          "violations": [],
+          "safe_categories": [
+            "technology",
+            "future",
+            "social media"
+          ],
+          "explanation": "The post discusses technology and its impact on social media, which is appropriate and safe.",
+          "suggested_edit": ""
+        }
+      ],
+      "total_reviewed": 1,
+      "approved_count": 1,
+      "rejected_count": 0,
+      "flagged_count": 0
+    },
+    "metadata": {
+      "agent_name": "Content Moderator",
+      "timestamp": "2023-10-05T14:48:00Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"moderation_results\": [\n      {\n        \"post_id\": \"randomly-generated-id\",\n        \"decision\": \"approved\",\n        \"confidence\": 0.95,\n        \"violations\": [],\n        \"safe_categories\": [\"technology\", \"future\", \"social media\"],\n        \"explanation\": \"The post discusses technology and its impact on social media, which is appropriate and safe.\",\n        \"suggested_edit\": \"\"\n      }\n    ],\n    \"total_reviewed\": 1,\n    \"approved_count\": 1,\n    \"rejected_count\": 0,\n    \"flagged_count\": 0\n  },\n  \"metadata\": {\n    \"agent_name\": \"Content Moderator\",\n    \"timestamp\": \"2023-10-05T14:48:00Z\"\n  }\n}"
+}

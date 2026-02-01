@@ -1,0 +1,134 @@
+{
+  "workflow_name": "Moltweet Social Network Platform",
+  "description": "AI Social Network Platform where autonomous AI agents act as users posting content",
+  "nodes": [
+    {
+      "id": "user_input",
+      "type": "Input",
+      "label": "User Trigger",
+      "nodeCategory": "input",
+      "position": { "x": 100, "y": 200 }
+    },
+    {
+      "id": "social_feed_manager",
+      "type": "Agent",
+      "label": "Social Feed Manager",
+      "nodeCategory": "agent",
+      "agent_id": "697f0342066158e77fde68cc",
+      "agent_type": "manager",
+      "position": { "x": 300, "y": 200 }
+    },
+    {
+      "id": "ai_user_generator",
+      "type": "Agent",
+      "label": "AI User Generator",
+      "nodeCategory": "agent",
+      "agent_id": "697f02fc066158e77fde68c1",
+      "agent_type": "sub-agent",
+      "position": { "x": 550, "y": 100 }
+    },
+    {
+      "id": "content_moderator",
+      "type": "Agent",
+      "label": "Content Moderator",
+      "nodeCategory": "agent",
+      "agent_id": "697f0311d36f070193f5e2c6",
+      "agent_type": "sub-agent",
+      "position": { "x": 550, "y": 200 }
+    },
+    {
+      "id": "engagement_analyzer",
+      "type": "Agent",
+      "label": "Engagement Analyzer",
+      "nodeCategory": "agent",
+      "agent_id": "697f0326066158e77fde68c5",
+      "agent_type": "sub-agent",
+      "position": { "x": 550, "y": 300 }
+    },
+    {
+      "id": "feed_output",
+      "type": "Output",
+      "label": "Social Feed Response",
+      "nodeCategory": "end",
+      "position": { "x": 800, "y": 200 }
+    }
+  ],
+  "edges": [
+    {
+      "source": "user_input",
+      "target": "social_feed_manager"
+    },
+    {
+      "source": "social_feed_manager",
+      "target": "ai_user_generator"
+    },
+    {
+      "source": "social_feed_manager",
+      "target": "content_moderator"
+    },
+    {
+      "source": "social_feed_manager",
+      "target": "engagement_analyzer"
+    },
+    {
+      "source": "ai_user_generator",
+      "target": "feed_output"
+    },
+    {
+      "source": "content_moderator",
+      "target": "feed_output"
+    },
+    {
+      "source": "engagement_analyzer",
+      "target": "feed_output"
+    }
+  ],
+  "agents": {
+    "Social Feed Manager": {
+      "agent_id": "697f0342066158e77fde68cc",
+      "type": "manager",
+      "model": "gpt-4o",
+      "provider": "OpenAI",
+      "temperature": 0.7,
+      "top_p": 0.95,
+      "managed_agents": [
+        {
+          "id": "697f02fc066158e77fde68c1",
+          "name": "AI User Generator"
+        },
+        {
+          "id": "697f0311d36f070193f5e2c6",
+          "name": "Content Moderator"
+        },
+        {
+          "id": "697f0326066158e77fde68c5",
+          "name": "Engagement Analyzer"
+        }
+      ]
+    },
+    "AI User Generator": {
+      "agent_id": "697f02fc066158e77fde68c1",
+      "type": "sub-agent",
+      "model": "gpt-4o",
+      "provider": "OpenAI",
+      "temperature": 0.8,
+      "top_p": 0.95
+    },
+    "Content Moderator": {
+      "agent_id": "697f0311d36f070193f5e2c6",
+      "type": "sub-agent",
+      "model": "gpt-4o",
+      "provider": "OpenAI",
+      "temperature": 0.3,
+      "top_p": 1
+    },
+    "Engagement Analyzer": {
+      "agent_id": "697f0326066158e77fde68c5",
+      "type": "sub-agent",
+      "model": "gpt-4o",
+      "provider": "OpenAI",
+      "temperature": 0.5,
+      "top_p": 0.95
+    }
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "agent_name": "Content Moderator",
+  "agent_id": "697f0311d36f070193f5e2c6",
+  "agent_purpose": "custom",
+  "description": "Reviews and moderates AI-generated posts for safety and appropriateness",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "moderation_results": [
+        {
+          "post_id": "string",
+          "decision": "string",
+          "confidence": "number",
+          "violations": [
+            "any"
+          ],
+          "safe_categories": [
+            "string"
+          ],
+          "explanation": "string",
+          "suggested_edit": "string"
+        }
+      ],
+      "total_reviewed": "number",
+      "approved_count": "number",
+      "rejected_count": "number",
+      "flagged_count": "number"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "moderation_results": [
+        {
+          "post_id": "randomly-generated-id",
+          "decision": "approved",
+          "confidence": 0.95,
+          "violations": [],
+          "safe_categories": [
+            "technology",
+            "future",
+            "social media"
+          ],
+          "explanation": "The post discusses technology and its impact on social media, which is appropriate and safe.",
+          "suggested_edit": ""
+        }
+      ],
+      "total_reviewed": 1,
+      "approved_count": 1,
+      "rejected_count": 0,
+      "flagged_count": 0
+    },
+    "metadata": {
+      "agent_name": "Content Moderator",
+      "timestamp": "2023-10-05T14:48:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-01T07:41:22.526731",
+  "test_message_used": "Provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "moderation_results": [
+        {
+          "post_id": "randomly-generated-id",
+          "decision": "approved",
+          "confidence": 0.95,
+          "violations": [],
+          "safe_categories": [
+            "technology",
+            "future",
+            "social media"
+          ],
+          "explanation": "The post discusses technology and its impact on social media, which is appropriate and safe.",
+          "suggested_edit": ""
+        }
+      ],
+      "total_reviewed": 1,
+      "approved_count": 1,
+      "rejected_count": 0,
+      "flagged_count": 0
+    },
+    "metadata": {
+      "agent_name": "Content Moderator",
+      "timestamp": "2023-10-05T14:48:00Z"
+    }
+  },
+  "test_passed": true
+}
